@@ -31,6 +31,20 @@ The project extends the EVTL pipeline approach
 introduced in Module 4 to work with HTML documents
 rather than JSON API responses.
 
+## Technical Modification
+
+I made a small, technical modification to experiment
+with the code and process before making the project
+my own.
+
+I made a modification to the transformation stage:
+
+File: src/nlp/stage03_transform.py
+
+I added a derived field to calculate the number of
+subject classifications assigned to the source
+document.
+
 The project is configured in
 [pyproject.toml](pyproject.toml).
 
