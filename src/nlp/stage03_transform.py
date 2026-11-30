@@ -265,6 +265,10 @@ def run_transform(
     )
     LOG.info(f"Calculated author count: {author_count}")
 
+    # Calculate derived field: subject count
+    subject_count: int = len(subjects.split(";")) if subjects != "unknown" else 0
+    LOG.info(f"Calculated subject count: {subject_count}")
+
     LOG.info("========================")
     LOG.info("STAGE 03f: Build record and create DataFrame")
     LOG.info("========================")
@@ -278,6 +282,7 @@ def run_transform(
         "abstract": abstract,
         "abstract_word_count": abstract_word_count,
         "author_count": author_count,
+        "subject_count": subject_count,
     }
 
     df = pd.DataFrame([record])
@@ -288,6 +293,7 @@ def run_transform(
     LOG.info(f"  Title: {title}")
     LOG.info(f"  Author count: {record['author_count']}")
     LOG.info(f"  Abstract word count: {record['abstract_word_count']}")
+    LOG.info(f"  Subject count: {record['subject_count']}")
     LOG.info(f"  DataFrame preview:\n{df.head()}")
 
     LOG.info("Sink: Pandas DataFrame created")
