@@ -27,9 +27,11 @@ validate its document structure,
 extract meaningful text and metadata,
 and save the results for analysis.
 
-The project extends the EVTL pipeline approach
-introduced in Module 4 to work with HTML documents
-rather than JSON API responses.
+The customized project uses an academic
+research paper from arXiv titled What,
+Who, and When: Structured Harm Assessment
+for Mental Health Safety via Short
+Reasoning.
 
 ## Technical Modification
 
@@ -50,8 +52,16 @@ The project is configured in
 
 ## Data
 
-The example retrieves an academic paper's abstract page
-from [arXiv](https://arxiv.org/abs/2602.20021).
+My project retrieves an academic paper's abstract page
+from [arXiv](https://arxiv.org/abs/2611.33263).
+
+Research Paper: What, Who, and When: Structured
+Harm Assessment for Mental Health Safety via
+Short Reasoning.
+
+The paper explores structured harm assessment for
+mental health safety using large language models
+and short reasoning.
 
 The source document contains information such as:
 
@@ -78,13 +88,14 @@ The pipeline has four stages:
 - **Transform** - extract text and metadata into a structured dataset.
 - **Load** - save the processed data to a CSV file.
 
-The example uses Requests for HTTP acquisition,
+The project uses Requests for HTTP acquisition,
 BeautifulSoup for HTML parsing,
 and Pandas for tabular data processing.
 
 The Transform stage also calculates
-derived fields such as abstract word count
-and number of authors.
+derived fields such as abstract word count,
+number of authors, and subject classification
+count.
 
 Explore these important project components:
 
@@ -117,14 +128,16 @@ uv run python -m nlp.pipeline_web_html
 
 ## Results
 
-The pipeline retrieves an HTML document,
+The pipeline retrieves the selected
+arXiv HTML document,
 validates its structure,
 extracts bibliographic information,
 and writes the results to a CSV file.
 
-The resulting dataset includes text and metadata
-along with derived measures
-such as abstract word count and author count.
+The resulting dataset contains one
+record with nine columns, including
+extracted metadata and three derived
+measures.
 
 Successful execution produces:
 
@@ -142,6 +155,24 @@ The following files are created:
 
 These artifacts provide evidence of successful
 HTML acquisition, validation, transformation, and persistence.
+
+The results should show the following:
+Calculated abstract word count: 249
+Calculated author count: 11
+Calculated subject count: 1
+
+The extracted research document has the following
+metadata:
+
+Title: What, Who, and When: Structured Harm Assessment
+for Mental Health Safety via Short Reasoning
+
+arXiv ID: 2611.33263
+
+Submission date: November 24, 2026
+
+Subject classification: Computer Science >
+Artificial Intelligence
 
 ## Verification
 
@@ -167,8 +198,8 @@ to check project files and publish the docs.
 
 GitHub Actions include:
 
-- [CI: Python and Documentation Checks](https://github.com/denisecase/nlp-05-web-documents/actions/workflows/ci-python-zensical.yml)
-- [CD: Documentation Deployment](https://github.com/denisecase/nlp-05-web-documents/actions/workflows/deploy-zensical.yml)
+- [CI: Python and Documentation Checks](https://github.com/rmerill20/nlp-05-web-documents-custom/actions/workflows/ci-python-zensical.yml)
+- [CD: Documentation Deployment](https://github.com/rmerrill20/nlp-05-web-documents-custom/actions/workflows/deploy-zensical.yml)
 
 ## Developer Reference
 
@@ -253,7 +284,7 @@ testing, documentation, and code quality.
 
 ## Links
 
-- [Hosted Documentation](https://denisecase.github.io/nlp-05-web-documents/)
+- [Hosted Documentation](https://rmerrill20.github.io/nlp-05-web-documents-custom/)
 - [Professional Python Workflow Guide](https://denisecase.github.io/pro-analytics-02/)
 - [Citation](CITATION.cff)
 - [License](LICENSE)

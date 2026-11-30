@@ -1,16 +1,19 @@
 # Web Mining and Applied NLP Project Report
 
-Web Mining and Applied NLP | Project 05 | Example Report
+Web Mining and Applied NLP | Project 05 | Custom Report
 
 ## Overview
 
 This project introduces web document acquisition
-and structured information extraction from HTML.
+and structured information extraction from HTML
+using an academic research paper published on
+arXiv.
 
-The objective is to retrieve an HTML document,
-validate its structure,
-extract meaningful text and metadata,
-and persist the results for analysis.
+The selected source is What, Who, and When:
+Structured Harm Assessment for Mental Health
+Safety via Short Reasoning.
+
+Source: https://arxiv.org/abs/2611.33263
 
 The project extends the EVTL architecture
 introduced in Module 4
@@ -32,7 +35,7 @@ The project uses:
 - Ruff, ty, and pytest for code verification.
 - Zensical and GitHub Pages for published documentation.
 
-The example retrieves an academic paper's
+The customized pipeline retrieves an academic paper's
 abstract page from arXiv.
 
 The pipeline implements four stages:
@@ -46,10 +49,20 @@ The Transform stage extracts fields including
 the paper title, authors, abstract,
 subject categories, and submission information.
 
-It also calculates abstract word count
-and author count.
+It also calculates abstract word count,
+author count, and subject classification
+count.
+
+These derived fields provide additional numerical
+information about the extracted research
+document.
 
 ## Verification
+
+The customized pipeline was exectued successfully
+using the following command:
+
+uv run python -m nlp.pipeline_web_html
 
 A successful execution displays:
 
@@ -88,6 +101,17 @@ and make web mining workflows more reproducible.
 The resulting structured text and metadata
 provide inputs for subsequent NLP analysis.
 
+This project demonstrates how metadata from
+an academic researach document can be
+converted into structured data for further
+analysis.
+
+The addition of dervied fields, including
+abstract word count, author count, and subject
+classification count, illustrates how
+extracted information can be enhanced during
+the transformation stage.
+
 ## Documentation Index
 
 - **Home** - this landing page
@@ -96,10 +120,10 @@ provide inputs for subsequent NLP analysis.
 
 ## Project Links
 
-- [GitHub Repository](https://github.com/denisecase/nlp-05-web-documents)
-- [Example Pipeline](https://github.com/denisecase/nlp-05-web-documents/blob/main/src/nlp/pipeline_web_html.py)
-- [Example Configuration](https://github.com/denisecase/nlp-05-web-documents/blob/main/src/nlp/config.py)
-- [Pipeline Stages](https://github.com/denisecase/nlp-05-web-documents/tree/main/src/nlp)
+- [GitHub Repository](https://github.com/rmerrill20/nlp-05-web-documents-custom)
+- [Example Pipeline](https://github.com/rmerrill20/nlp-05-web-documents-custom/blob/main/src/nlp/pipeline_web_html.py)
+- [Example Configuration](https://github.com/rmerrill20/nlp-05-web-documents-custom/blob/main/src/nlp/config.py)
+- [Pipeline Stages](https://github.com/rmerill20/nlp-05-web-documents-custom/tree/main/src/nlp)
 
 ## Project Resources
 

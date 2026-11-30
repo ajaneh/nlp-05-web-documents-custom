@@ -48,8 +48,20 @@ Follow [Workflow D: Apply Skills](https://denisecase.github.io/pro-analytics-02/
 **Your problem:** Extract and analyze metadata
 from an academic paper of your choice.
 
-Select a different paper from
-[arXiv](https://arxiv.org/).
+## Selected Research Source
+
+The customized project uses the following
+arXiv research paper:
+
+<b>What, Who, and When: Structured Harm
+Assessment for Mental Health Safety via
+Short Reasoning </b>
+
+[arXiv](https://arxiv.org/abs/2611.33263).
+
+The paper explores structured harm
+assessment for mental health safety using
+large language models and short reasoning.
 
 Keep the original `.py` files as working examples.
 Create and modify copies for your custom processing stages.
@@ -68,8 +80,15 @@ the **new custom repository name**.
 
 Add one new derived field to the Transform stage.
 
-For example, calculate the number of sentences
-in the extracted abstract.
+For this project, the technical modification
+calculates the number of subject classifications
+assigned to the extracted research document.
+
+The new field is named subject_count.
+
+The calculation uses the extracted subject
+information and assigns a count of zero
+when subject information is unavailable.
 
 Verify that the new field appears
 in the resulting DataFrame and CSV artifact.
