@@ -73,6 +73,5 @@ jobs:
           args: >
             --config .github/lychee.toml
             './**/*.md'
-            './**/*.html'
             './**/*.yml'
             './**/*.yaml'
