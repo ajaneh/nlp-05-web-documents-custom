@@ -198,7 +198,7 @@ to check project files and publish the docs.
 
 GitHub Actions include:
 
-- [CI: Python and Documentation Checks](https://github.com/rmerill20/nlp-05-web-documents-custom/actions/workflows/ci-python-zensical.yml)
+- [CI: Python and Documentation Checks](https://github.com/rmerrill20/nlp-05-web-documents-custom/actions/workflows/ci-python-zensical.yml)
 - [CD: Documentation Deployment](https://github.com/rmerrill20/nlp-05-web-documents-custom/actions/workflows/deploy-zensical.yml)
 
 ## Developer Reference

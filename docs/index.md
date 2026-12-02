@@ -123,7 +123,7 @@ the transformation stage.
 - [GitHub Repository](https://github.com/rmerrill20/nlp-05-web-documents-custom)
 - [Example Pipeline](https://github.com/rmerrill20/nlp-05-web-documents-custom/blob/main/src/nlp/pipeline_web_html.py)
 - [Example Configuration](https://github.com/rmerrill20/nlp-05-web-documents-custom/blob/main/src/nlp/config.py)
-- [Pipeline Stages](https://github.com/rmerill20/nlp-05-web-documents-custom/tree/main/src/nlp)
+- [Pipeline Stages](https://github.com/rmerrill20/nlp-05-web-documents-custom/tree/main/src/nlp)
 
 ## Project Resources
 

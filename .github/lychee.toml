@@ -103,6 +103,7 @@ exclude = [
   "\\.local",        # WHY: Exclude local network domains
 ]
 
+
 # === Path exclusions ===
 
 # WHY: Exclude paths not relevant for link checking.
@@ -114,4 +115,9 @@ exclude_path = [
   "ALL-PY-SRC",
   "ALL-COURSE",
   "ALL-COURSE-PY-SRC",
+
+  # WHY: Downloaded arXiv HTML is raw source data, not project documentation.
+  # OBS: External root-relative assets cannot resolve from a local HTML file.
+  #      Preserve the original downloaded HTML without modifying its contents.
+  "(^|/)data/raw/case_raw\\.html$",
 ]
