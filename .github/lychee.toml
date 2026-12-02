@@ -116,8 +116,7 @@ exclude_path = [
   "ALL-COURSE",
   "ALL-COURSE-PY-SRC",
 
-  # WHY: Downloaded arXiv HTML is raw source data, not project documentation.
-  # OBS: External root-relative assets cannot resolve from a local HTML file.
-  #      Preserve the original downloaded HTML without modifying its contents.
-  "(^|/)data/raw/case_raw\\.html$",
+  # WHY: Exclude downloaded source HTML from documentation link checking.
+  # OBS: Raw webpages contain root-relative links that require their original domain.
+  "(^|/)data/raw/",
 ]
